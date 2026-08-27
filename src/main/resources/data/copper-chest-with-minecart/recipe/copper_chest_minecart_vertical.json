@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C",
+    "M"
+  ],
+  "key": {
+    "C": "minecraft:copper_chest",
+    "M": "minecraft:minecart"
+  },
+  "result": {
+    "id": "copper-chest-with-minecart:copper_chest_minecart",
+    "count": 1
+  }
+}
